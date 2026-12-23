@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.namaproyek" // Sesuaikan dengan package name proyek Anda
+    namespace = "com.example.kalkulator" // Sesuaikan dengan package name proyek Anda
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.namaproyek" // Sesuaikan dengan package name proyek Anda
+        applicationId = "com.example.kalkulator" // Sesuaikan dengan package name proyek Anda
         minSdk = 24
         targetSdk = 34
         versionCode = 1
